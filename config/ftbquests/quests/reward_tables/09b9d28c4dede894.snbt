@@ -1,0 +1,63 @@
+{
+	id: "09B9D28C4DEDE894"
+	loot_size: 1
+	order_index: 0
+	rewards: [
+		{
+			count: 4
+			id: "24F77E0A83EACD61"
+			item: {
+				count: 1
+				id: "farmersdelight:cabbage"
+			}
+		}
+		{
+			count: 4
+			id: "22FABDBF3B982F9C"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+		}
+		{
+			count: 4
+			id: "03FDFCB15D6318E0"
+			item: {
+				count: 1
+				id: "minecraft:beetroot"
+			}
+		}
+		{
+			count: 4
+			id: "4F0229F23D310A04"
+			item: {
+				count: 1
+				id: "minecraft:carrot"
+			}
+		}
+		{
+			count: 4
+			id: "200C5B877F57FBD0"
+			item: {
+				count: 1
+				id: "minecraft:apple"
+			}
+		}
+		{
+			count: 4
+			id: "513745646E6213B8"
+			item: {
+				count: 1
+				id: "minecraft:potato"
+			}
+		}
+		{
+			count: 8
+			id: "10135E8A335AE0F6"
+			item: {
+				count: 1
+				id: "minecraft:melon_slice"
+			}
+		}
+	]
+}

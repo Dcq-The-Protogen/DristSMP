@@ -1,0 +1,17 @@
+{
+	icon: {
+		components: {
+			"vortylib:group_component": "silk_cloth"
+			"vortylib:group_item_component": "silk_cloth"
+		}
+		id: "weaversparadise:silk_cloth"
+	}
+	id: "062F7C53EB403127"
+	loot_size: 1
+	order_index: 4
+	rewards: [
+		{ id: "7A0424773C16F9A7", item: { components: { "vortylib:group_component": "silk_cloth", "vortylib:group_item_component": "silk_cloth" }, count: 1, id: "weaversparadise:silk_cloth" } }
+		{ id: "11AD91D203E4CA60", item: { components: { "vortylib:group_component": "wool_cloth", "vortylib:group_item_component": "wool_cloth" }, count: 1, id: "weaversparadise:wool_cloth" } }
+		{ id: "3286F9D34D812F93", item: { components: { "vortylib:group_component": "cotton_cloth", "vortylib:group_item_component": "cotton_cloth" }, count: 1, id: "weaversparadise:cotton_cloth" } }
+	]
+}

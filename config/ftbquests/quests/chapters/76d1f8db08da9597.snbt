@@ -1,0 +1,29 @@
+{
+	addon_bg_alpha: 255
+	addon_bg_image: "minecraft:block/loom_bottom"
+	addon_bg_tile_size: 32
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "76d1f8db08da9597"
+	group: ""
+	id: "76D1F8DB08DA9597"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [{
+		id: "19459A94C9BF1D21"
+		rewards: [{
+			id: "54220CE8D8B64D06"
+			type: "xp"
+			xp: 10
+		}]
+		shape: "rsquare"
+		size: 4.0d
+		tasks: [{
+			id: "42EC45D72AC928C4"
+			type: "checkmark"
+		}]
+		x: 0.0d
+		y: 0.5d
+	}]
+}

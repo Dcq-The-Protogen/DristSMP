@@ -1,0 +1,34 @@
+{
+	icon: {
+		id: "weaversparadise:wool_spool"
+	}
+	id: "5916C069BB6E9D67"
+	loot_size: 1
+	order_index: 3
+	rewards: [
+		{
+			count: 3
+			id: "27AC7F47A6DA26CB"
+			item: {
+				count: 1
+				id: "weaversparadise:cotton_spool"
+			}
+		}
+		{
+			count: 3
+			id: "587FD80BB36CE3FE"
+			item: {
+				count: 1
+				id: "weaversparadise:wool_spool"
+			}
+		}
+		{
+			count: 3
+			id: "313BE02B3244892F"
+			item: {
+				count: 1
+				id: "weaversparadise:silk_spool"
+			}
+		}
+	]
+}

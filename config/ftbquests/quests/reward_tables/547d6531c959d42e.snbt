@@ -1,0 +1,16 @@
+{
+	icon: {
+		id: "minecraft:red_dye"
+	}
+	id: "547D6531C959D42E"
+	loot_size: 1
+	order_index: 5
+	rewards: [
+		{ id: "4508FAE66E513DDD", item: { count: 1, id: "minecraft:black_dye" } }
+		{ id: "7496D2CD4846E327", item: { count: 1, id: "minecraft:red_dye" } }
+		{ id: "04956A50B9FA38D5", item: { count: 1, id: "minecraft:yellow_dye" } }
+		{ id: "4FCCF6138C4C547E", item: { count: 1, id: "minecraft:brown_dye" } }
+		{ id: "30AC2C6EB4B398A9", item: { count: 1, id: "minecraft:green_dye" } }
+		{ id: "4699CF8BBAE8544A", item: { count: 1, id: "minecraft:blue_dye" } }
+	]
+}

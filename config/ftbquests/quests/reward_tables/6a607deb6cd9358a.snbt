@@ -1,0 +1,19 @@
+{
+	id: "6A607DEB6CD9358A"
+	loot_size: 1
+	order_index: 2
+	rewards: [
+		{ id: "053E4BE0A3667E63", item: { count: 1, id: "offroad:small_tire" } }
+		{ id: "48552FE48FE0FEE6", item: { count: 1, id: "offroad:tire" } }
+		{ id: "48EE34747251E7F2", item: { count: 1, id: "offroad:large_tire" } }
+		{ id: "030740CBA388672D", item: { count: 1, id: "offroad:monstrous_tire" } }
+		{
+			count: 6
+			id: "0B5B73FC200317D8"
+			item: {
+				count: 1
+				id: "minecraft:dried_kelp"
+			}
+		}
+	]
+}

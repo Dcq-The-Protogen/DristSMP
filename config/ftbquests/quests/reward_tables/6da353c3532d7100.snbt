@@ -1,0 +1,47 @@
+{
+	id: "6DA353C3532D7100"
+	loot_size: 1
+	order_index: 6
+	rewards: [
+		{
+			count: 4
+			id: "1D64748AE68C45DF"
+			item: {
+				count: 1
+				id: "create:andesite_casing"
+			}
+		}
+		{
+			count: 16
+			id: "5940AFB57AEDAD7A"
+			item: {
+				count: 1
+				id: "create:shaft"
+			}
+		}
+		{
+			count: 2
+			id: "26D07C4708587A92"
+			item: {
+				count: 1
+				id: "create:depot"
+			}
+		}
+		{
+			count: 6
+			id: "3626F3B7862851BA"
+			item: {
+				count: 1
+				id: "create:large_cogwheel"
+			}
+		}
+		{
+			count: 8
+			id: "23869F5A32FD56B5"
+			item: {
+				count: 1
+				id: "create:cogwheel"
+			}
+		}
+	]
+}

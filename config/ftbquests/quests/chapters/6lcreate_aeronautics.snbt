@@ -1,0 +1,395 @@
+{
+	addon_bg_alpha: 255
+	addon_bg_image: "createdieselgenerators:block/bulk_fermenter/side"
+	addon_bg_tile_size: 32
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "6lcreate_aeronautics"
+	group: "5E7783E7C03D9974"
+	icon: {
+		id: "simulated:physics_assembler"
+	}
+	id: "7895478B773A1D80"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3686D960BD7975E7"
+			rewards: [{
+				count: 2
+				id: "04966EA44272BB0F"
+				item: {
+					count: 1
+					id: "create:andesite_casing"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 2.0d
+			tasks: [{
+				id: "6ED8FCC2EB457BC9"
+				item: { count: 1, id: "simulated:physics_assembler" }
+				type: "item"
+			}]
+			x: 0.013265306122434595d
+			y: 1.280059523809527d
+		}
+		{
+			dependencies: ["3686D960BD7975E7"]
+			id: "5405B3D3F02A2733"
+			rewards: [{
+				count: 8
+				id: "64830AF6BF849433"
+				item: {
+					count: 1
+					id: "aeronautics:white_envelope"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.8125d
+			tasks: [{
+				id: "5893905FF4AF3EFD"
+				item: { count: 1, id: "aeronautics:white_envelope" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -0.90625d
+		}
+		{
+			dependencies: ["5405B3D3F02A2733"]
+			id: "3EEDCBFA8B0A884A"
+			rewards: [{
+				count: 4
+				id: "5EAB4010A1E44B8A"
+				item: {
+					count: 1
+					id: "minecraft:coal"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "785DC2A098AE896C"
+				item: { count: 1, id: "aeronautics:adjustable_burner" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["3EEDCBFA8B0A884A"]
+			id: "4B6345AAADAAAFEC"
+			rewards: [{
+				count: 4
+				id: "12452C1E796DB3AC"
+				item: {
+					count: 1
+					id: "create:fluid_tank"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "401BC3CFDA5661F0"
+				item: { count: 1, id: "aeronautics:steam_vent" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["5405B3D3F02A2733"]
+			id: "245A9E61CE61A021"
+			rewards: [{
+				count: 4
+				id: "4E6C8D50206AF3A7"
+				item: {
+					count: 1
+					id: "create_high_seas:white_sail"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "14924AB26E885DEF"
+				item: { count: 1, id: "aeronautics:propeller_bearing" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["245A9E61CE61A021"]
+			id: "4E0FAEF187704042"
+			rewards: [{
+				count: 4
+				id: "0514121690ACFFEF"
+				item: {
+					count: 1
+					id: "create_high_seas:white_sail"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "2984E2EC6093517B"
+				item: { count: 1, id: "aeronautics:gyroscopic_propeller_bearing" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["5405B3D3F02A2733"]
+			id: "5621FAF633828998"
+			rewards: [{
+				count: 4
+				id: "5BC78519AE05272D"
+				item: {
+					count: 1
+					id: "create:andesite_alloy"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "1930E3C00C7701C6"
+				item: { count: 1, id: "aeronautics:wooden_propeller" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["5621FAF633828998"]
+			id: "3DFFE4A261E6D07C"
+			rewards: [{
+				count: 4
+				id: "140700A4FFF5409D"
+				item: {
+					count: 1
+					id: "create:andesite_alloy"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "2B8F1168C85AE4EC"
+				item: { count: 1, id: "aeronautics:andesite_propeller" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3DFFE4A261E6D07C"]
+			id: "30F7EC572357C88B"
+			tasks: [{
+				id: "79F6BA1AECB70114"
+				item: { count: 1, id: "aeronautics:smart_propeller" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["3686D960BD7975E7"]
+			id: "277AC0093CEEBBE2"
+			rewards: [
+				{
+					count: 4
+					id: "19408F6820000F14"
+					item: {
+						count: 1
+						id: "create:andesite_alloy"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "0EBB046ABC2DCB1E"
+					item: {
+						count: 1
+						id: "offroad:tire"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "6DEA8CBE4F052879"
+				item: { count: 1, id: "offroad:wheel_mount" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["277AC0093CEEBBE2"]
+			id: "15379E0A6135D6DB"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4000C0972F8AEBF6"
+				table_id: 7665265015881545098L
+				type: "choice"
+			}]
+			tasks: [{
+				id: "753103A1466C65D8"
+				item: { count: 1, id: "offroad:small_tire" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["277AC0093CEEBBE2"]
+			id: "0566FC104FAD6009"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2380B9AF0271935D"
+				table_id: 7665265015881545098L
+				type: "choice"
+			}]
+			tasks: [{
+				id: "171A8A47AE655672"
+				item: { count: 1, id: "offroad:large_tire" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["277AC0093CEEBBE2"]
+			id: "1F42F946BAB08393"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1F0088FF5E59B4FE"
+				table_id: 7665265015881545098L
+				type: "choice"
+			}]
+			tasks: [{
+				id: "136F971EA1790C7D"
+				item: { count: 1, id: "offroad:monstrous_tire" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["277AC0093CEEBBE2"]
+			id: "6BAED206AA85388C"
+			rewards: [{
+				count: 4
+				id: "2E7BEE9BC237210E"
+				item: {
+					count: 1
+					id: "create:andesite_alloy"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "14DEB779B0B1352B"
+				item: { count: 1, id: "offroad:borehead_bearing" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["6BAED206AA85388C"]
+			id: "500437D67F97F46C"
+			rewards: [{
+				count: 4
+				id: "4659306EE1A34D42"
+				item: {
+					count: 1
+					id: "create:andesite_alloy"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "710E9A8AE60B2B88"
+				item: { count: 1, id: "offroad:rockcutting_wheel" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 4.5d
+		}
+		{
+			dep_control_pts: {
+				3686D960BD7975E7: [
+					-3.386734693877557d
+					2.9657738095238173d
+					-3.0438775510204152d
+					-1.3770833333333314d
+				]
+			}
+			dependencies: ["3686D960BD7975E7"]
+			id: "3857F6CA506602AD"
+			rewards: [
+				{
+					count: 4
+					id: "4B8D951A6ABE9FAE"
+					item: {
+						count: 1
+						id: "minecraft:coal"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "2F418071F9455C68"
+					item: {
+						count: 1
+						id: "create:andesite_alloy"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "2769C96AB602243F"
+				item: { count: 1, id: "create_high_seas:boat_engine" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3686D960BD7975E7"]
+			id: "1F573B7CEAC738E7"
+			rewards: [{
+				count: 8
+				id: "7C43FC9E39F486CE"
+				item: {
+					count: 1
+					id: "minecraft:coal"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "4BC517C5C61EFEA7"
+				item: { count: 1, id: "simulated:red_portable_engine" }
+				type: "item"
+			}]
+			x: 2.4857142857142875d
+			y: 1.335714285714289d
+		}
+		{
+			dependencies: ["1F573B7CEAC738E7"]
+			id: "4646FFA7B19DBD84"
+			rewards: [{
+				count: 2
+				id: "786B85905ECCD0F5"
+				item: {
+					count: 1
+					id: "create:redstone_link"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "30D4C5AD6C3CEFBF"
+				item: { count: 1, id: "simulated:directional_gearshift" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 0.0d
+		}
+	]
+}

@@ -1,0 +1,262 @@
+{
+	addon_bg_alpha: 120
+	addon_bg_image: "minecraft:block/white_wool"
+	addon_bg_tile_size: 64
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "sewing"
+	group: "0CE30E5663F55A6C"
+	icon: {
+		components: {
+			"vortylib:group_component": "cotton_cloth"
+			"vortylib:group_item_component": "cotton_cloth"
+		}
+		id: "weaversparadise:cotton_cloth"
+	}
+	id: "3C0694175FB4807A"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "55C7F2A6248D9F36"
+			rewards: [{
+				id: "3F4A91C15D61495F"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			size: 2.0d
+			tasks: [{
+				id: "219CE721A21637DD"
+				type: "checkmark"
+			}]
+			x: -0.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["55C7F2A6248D9F36"]
+			id: "35145A6163AC2A78"
+			rewards: [
+				{
+					id: "77A0CE9CE29C7B13"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "658D8D32F499212E"
+					table_id: 6419529879211908455L
+					type: "all_table"
+				}
+			]
+			tasks: [{
+				id: "25A3AC2EF2810B0B"
+				item: { count: 1, id: "weaversparadise:spinning_jenny" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["55C7F2A6248D9F36"]
+			id: "0590FF819B4090EA"
+			rewards: [
+				{
+					count: 5
+					id: "4DAC9894AD9EFB44"
+					item: {
+						count: 1
+						id: "minecraft:white_wool"
+					}
+					type: "item"
+				}
+				{
+					id: "0729688179B031B5"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "6D2B65020F3DD18A"
+				item: { count: 1, id: "cold_sweat:sewing_table" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["55C7F2A6248D9F36"]
+			id: "4B86A4708D5A2201"
+			rewards: [{
+				id: "6F663B2322FCB1BB"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				count: 6L
+				id: "3EE3A75D36D28908"
+				item: { count: 1, id: "weaversparadise:raw_cotton" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["55C7F2A6248D9F36"]
+			id: "7E76B34EADACF3C9"
+			rewards: [
+				{
+					id: "77F3D83D8393D38B"
+					item: {
+						count: 1
+						id: "minecraft:shears"
+					}
+					type: "item"
+				}
+				{
+					id: "67C969520795CDD7"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				count: 6L
+				id: "3F67FF9317C7AA27"
+				item: { count: 1, id: "minecraft:white_wool" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["55C7F2A6248D9F36"]
+			id: "2D6EBB455EAD198E"
+			rewards: [{
+				count: 6
+				id: "4B5DC0DC035DB6E3"
+				item: {
+					count: 1
+					id: "minecraft:string"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 6L
+				id: "7F0859EA1178375A"
+				item: { count: 1, id: "weaversparadise:silk_spool" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["35145A6163AC2A78"]
+			id: "62E2271E9623D38B"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "03005B88B9DD34D0"
+					table_id: 445711588003950887L
+					type: "loot"
+				}
+				{
+					id: "784DD9D7F0A63F77"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "435FC02449951D39"
+				item: { count: 1, id: "weaversparadise:clothcrafting_station" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["62E2271E9623D38B"]
+			id: "61139DA1C0883585"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "78D5A6F7C5ABDBBA"
+					table_id: 6088133535780688942L
+					type: "all_table"
+				}
+				{
+					id: "3F6CA3AAA4416A75"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "00763DCA27C5FB2B"
+				item: { count: 1, id: "weaversparadise:dyemaking_block" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["61139DA1C0883585"]
+			id: "580E94D6FBFAFB01"
+			rewards: [{
+				id: "4DD78747A6C3FBE8"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "59B5DCC2F0A7AE6D"
+				item: { count: 1, id: "weaversparadise:dyeing_barrel" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["62E2271E9623D38B"]
+			id: "25440F2DA9346C73"
+			rewards: [{
+				count: 5
+				id: "0C9010A108C4E006"
+				item: {
+					count: 1
+					id: "minecraft:string"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "73B4DEC4999B43AA"
+				item: { count: 1, id: "weaversparadise:needle_with_thread" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -8.5d
+		}
+		{
+			dependencies: ["62E2271E9623D38B"]
+			id: "4255954E053D4A79"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5BD48658B9C48B2E"
+					table_id: 445711588003950887L
+					type: "choice"
+				}
+				{
+					id: "52B9AEA0D8CD31E7"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "5DCE9896F6D67292"
+				item: { count: 1, id: "weaversparadise:weavers_shears" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -7.0d
+		}
+	]
+}

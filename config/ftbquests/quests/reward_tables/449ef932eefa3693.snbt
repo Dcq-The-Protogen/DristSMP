@@ -1,0 +1,39 @@
+{
+	id: "449EF932EEFA3693"
+	loot_size: 1
+	order_index: 1
+	rewards: [
+		{
+			count: 2
+			id: "749907915F8D834D"
+			item: {
+				count: 1
+				id: "kaleidoscope_tavern:grape"
+			}
+		}
+		{
+			count: 2
+			id: "07F5D75F9A1EC099"
+			item: {
+				count: 1
+				id: "kaleidoscope_tavern:ice_grape"
+			}
+		}
+		{
+			count: 2
+			id: "382960B6FBC3A152"
+			item: {
+				count: 1
+				id: "kaleidoscope_tavern:gold_grape"
+			}
+		}
+		{
+			count: 2
+			id: "3FB0A9A87CC84F50"
+			item: {
+				count: 1
+				id: "kaleidoscope_tavern:green_grape"
+			}
+		}
+	]
+}
